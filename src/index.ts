@@ -1,5 +1,11 @@
+import { existsSync } from 'node:fs'
 import { serve } from '@hono/node-server'
-import app from './app.js'
+
+if (existsSync('.env')) {
+  process.loadEnvFile('.env')
+}
+
+const { default: app } = await import('./app.js')
 
 serve({
   fetch: app.fetch,
