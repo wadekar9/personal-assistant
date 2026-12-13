@@ -34,6 +34,13 @@
       "skillPath": "skills/migrate-ai-sdk-v6-to-v7/SKILL.md",
       "source": "vercel/ai",
       "sourceType": "github"
+    },
+    "use-railway": {
+      "commit": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
+      "computedHash": "dd23ae742044c99881495870c5e1fe21248a1ee8664538081938971d9bec0b05",
+      "skillPath": "plugins/railway/skills/use-railway/SKILL.md",
+      "source": "railwayapp/railway-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
